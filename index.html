@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de suplementación · JE Coaching</title>
+<meta name="description" content="Un suplemento es el 5 %. Cuáles valen, cuánto y cuándo — y cuáles todavía no te tocan. Guía de JE Coaching.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Un suplemento es el 5 % · Guía de suplementación">
+<meta property="og:description" content="Cuáles valen, cuánto y cuándo — y cuáles todavía no te tocan. Con nota de evidencia en cada uno.">
+<meta name="theme-color" content="#6E1826">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap">
+
+<style>
+:root{
+  --papel:#FBFAF9;
+  --papel-2:#FFFFFF;
+  --crema:#F4EFEC;
+  --tinta:#171310;
+  --humo:#6E6560;
+  --humo-2:#9A918B;
+  --vino:#6E1826;
+  --rojo:#A82036;
+  --linea:rgba(110,24,38,.20);
+  --linea-2:rgba(23,19,16,.11);
+
+  --measure:39rem;
+
+  --f-titulo:"Raleway","Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  background:var(--papel);
+  color:var(--tinta);
+  font-family:var(--f-body);
+  font-size:1.0625rem;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+
+.envoltura{max-width:47rem;margin:0 auto;padding:0 1.5rem}
+.prosa{max-width:var(--measure)}
+.prosa p{margin:0 0 1em}
+.prosa p:last-child{margin-bottom:0}
+
+section{padding:3.75rem 0;border-top:1px solid var(--linea-2)}
+
+h1,h2,h3{margin:0;text-wrap:balance}
+
+.titular{
+  font-family:var(--f-titulo);font-weight:800;
+  font-size:clamp(2.5rem,10vw,4.1rem);line-height:1.02;letter-spacing:-.03em;
+}
+h2{
+  font-family:var(--f-titulo);font-weight:700;
+  font-size:clamp(1.75rem,5.2vw,2.35rem);line-height:1.1;letter-spacing:-.022em;
+}
+h3{font-family:var(--f-body);font-weight:600;font-size:1.0625rem;line-height:1.4}
+
+.rotulo{
+  font-size:.7rem;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--humo);margin:0;
+}
+.rotulo--vino{color:var(--rojo)}
+
+.entradilla{font-size:clamp(1.05rem,2.4vw,1.2rem);line-height:1.55;color:var(--humo);max-width:32rem}
+.apunte{font-size:.88rem;line-height:1.6;color:var(--humo)}
+
+strong{font-weight:600;color:#000}
+
+/* ---------- logo ---------- */
+.sello{display:block;background-repeat:no-repeat;background-position:center;background-size:contain}
+.marca__logo{width:132px;aspect-ratio:614/386;background-image:url("data:image/png;base64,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")}
+.mio__sello{width:42px;aspect-ratio:213/286;flex:none;margin-top:.1rem;background-image:url("data:image/png;base64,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");opacity:.9}
+
+/* ---------- portada ---------- */
+.portada{
+  min-height:82vh;display:flex;flex-direction:column;
+  justify-content:center;gap:2.25rem;padding:3.5rem 0;
+}
+.portada .titular em{font-style:normal;color:var(--rojo)}
+
+/* ---------- balanza 95/5 ---------- */
+.balanza{max-width:var(--measure)}
+.balanza__barra{display:flex;height:2.6rem;overflow:hidden;border:1px solid var(--linea)}
+.balanza__tramo{
+  display:flex;align-items:center;font-size:.68rem;font-weight:700;
+  letter-spacing:.16em;padding:0 .8rem;white-space:nowrap;transform-origin:left center;
+}
+.balanza__tramo--base{flex:0 0 95%;background:var(--crema);color:var(--humo)}
+.balanza__tramo--extra{flex:1 1 auto;background:var(--vino);color:#fff;justify-content:center;padding:0 .3rem}
+.balanza__pie{
+  display:flex;justify-content:space-between;gap:1rem;
+  margin-top:.65rem;font-size:.78rem;color:var(--humo);
+}
+
+/* ---------- evidencia ---------- */
+.evidencia{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.66rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--humo);white-space:nowrap;
+}
+.puntos{display:inline-flex;gap:.26rem}
+.punto{width:.42rem;height:.42rem;border-radius:50%;background:rgba(23,19,16,.16)}
+.punto--on{background:var(--rojo)}
+
+/* ---------- ficha ---------- */
+.ficha{
+  border:1px solid var(--linea-2);background:var(--papel-2);
+  padding:1.75rem 1.6rem;margin-top:1.5rem;
+}
+.ficha__cabecera{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem .9rem;
+  padding-bottom:1.1rem;border-bottom:1px solid var(--linea);
+}
+.ficha__num{
+  font-family:var(--f-titulo);font-weight:800;font-size:2.1rem;
+  line-height:1;letter-spacing:-.04em;color:var(--rojo);
+}
+.ficha__nombre{
+  font-family:var(--f-titulo);font-weight:700;font-size:1.3rem;
+  letter-spacing:-.02em;line-height:1.15;margin-right:auto;
+}
+.ficha__cuerpo{padding-top:1.3rem}
+.ficha__texto p{margin:0 0 .95em;max-width:34rem;font-size:1rem}
+.ficha__texto p:last-child{margin-bottom:0}
+
+/* ---------- 4 filas fijas, siempre llenas ---------- */
+.datos{margin:1.4rem 0 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+.datos__fila{
+  display:grid;grid-template-columns:8rem 1fr;gap:0 1.25rem;
+  padding:.85rem 0;border-top:1px solid var(--linea-2);align-items:baseline;
+}
+.datos__fila:first-child{border-top:0}
+.datos__fila dt{
+  font-size:.64rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--humo-2);line-height:1.9;
+}
+.datos__fila dd{margin:0;font-size:.94rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.datos__fila dd b{font-weight:600;display:block}
+.datos__fila dd span{display:block;font-size:.85rem;line-height:1.45;color:var(--humo);margin-top:.15rem}
+
+.aviso{
+  border-left:2px solid var(--rojo);padding:.2rem 0 .2rem 1rem;
+  margin:1.35rem 0 0;font-size:.93rem;line-height:1.6;max-width:34rem;
+}
+.aviso .rotulo{display:block;margin-bottom:.3rem;font-size:.66rem}
+
+.mio{
+  margin-top:1.5rem;padding:1.15rem;background:var(--crema);
+  display:flex;gap:1rem;align-items:flex-start;
+}
+.mio div{font-size:.93rem;line-height:1.6;color:var(--humo)}
+.mio b{color:var(--rojo);font-weight:700;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.25rem}
+.mio strong{color:var(--tinta);font-weight:600}
+
+/* ---------- listas ---------- */
+.pilares{list-style:none;margin:1.5rem 0 0;padding:0;border-top:1px solid var(--linea);max-width:36rem}
+.pilares li{padding:.95rem 0;display:flex;gap:1rem;border-bottom:1px solid var(--linea-2)}
+.pilares b{
+  font-family:var(--f-titulo);font-weight:800;font-size:1.15rem;
+  line-height:1.5;color:var(--rojo);flex:none;width:1.2rem;letter-spacing:-.03em;
+}
+.pilares span{font-size:.97rem;line-height:1.55}
+.pilares span i{display:block;color:var(--humo);font-style:normal;font-size:.86rem;margin-top:.1rem}
+
+.leyenda{margin-top:1.5rem;border-top:1px solid var(--linea);max-width:36rem}
+.leyenda__fila{
+  display:grid;grid-template-columns:8.5rem 1fr;gap:0 1.25rem;
+  padding:.8rem 0;border-bottom:1px solid var(--linea-2);align-items:baseline;
+}
+.leyenda__fila p{margin:0;font-size:.9rem;line-height:1.5;color:var(--humo)}
+
+/* ---------- capítulo 06: fichas desplegables ---------- */
+.extra{border-top:1px solid var(--linea);padding-top:1.3rem;margin-top:1.9rem}
+.extra>summary{display:block;list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.extra>summary::-webkit-details-marker{display:none}
+.extra>summary::marker{content:""}
+.extra>summary:focus-visible{outline:2px solid var(--rojo);outline-offset:4px}
+.extra__cabecera{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem .9rem;margin-bottom:.75rem}
+.extra__nombre{
+  font-family:var(--f-titulo);font-weight:700;font-size:1.12rem;
+  letter-spacing:-.02em;line-height:1.2;margin-right:auto;
+}
+.extra p{margin:.9rem 0 0;font-size:.95rem;line-height:1.6}
+.veredicto{
+  display:block;background:var(--crema);padding:.85rem 1rem;
+  font-size:.9rem;line-height:1.55;transition:background .18s ease;
+}
+.extra>summary:hover .veredicto{background:#EFE7E3}
+.veredicto b{
+  display:block;font-size:.64rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--rojo);margin-bottom:.25rem;
+}
+.extra__pista{
+  display:inline-flex;align-items:center;gap:.45rem;margin-top:.75rem;
+  font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--rojo);transition:color .18s ease;
+}
+.extra__pista::after{
+  content:"+";font-size:.95rem;line-height:1;font-weight:700;
+  width:1.05rem;height:1.05rem;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid currentColor;
+}
+.extra>summary:hover .extra__pista{color:var(--vino)}
+.extra[open]>summary .extra__pista{color:var(--humo-2)}
+.extra[open]>summary .extra__pista::after{content:"\2013"}
+
+/* ---------- stack ---------- */
+.tabla-envoltura{overflow-x:auto;margin-top:1.5rem}
+table{border-collapse:collapse;width:100%;min-width:32rem;font-size:.92rem}
+caption{text-align:left;font-size:.78rem;color:var(--humo);padding-bottom:.55rem}
+th,td{text-align:left;padding:.8rem 1rem .8rem 0;border-bottom:1px solid var(--linea-2);vertical-align:top}
+thead th{
+  font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--humo-2);border-bottom:1px solid var(--linea);
+}
+tbody th{font-weight:600;white-space:nowrap;padding-right:1.25rem}
+td span{display:block;color:var(--humo);font-size:.85rem;line-height:1.45;margin-top:.15rem}
+
+.totales{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 0;padding:0}
+.totales li{
+  list-style:none;border:1px solid var(--linea);padding:.4rem .75rem;
+  font-size:.83rem;font-variant-numeric:tabular-nums;
+}
+.totales li b{font-weight:700}
+
+/* ---------- cierre ---------- */
+.cierre{padding-bottom:5rem}
+.firma{
+  font-weight:500;font-size:clamp(1.35rem,3.2vw,1.85rem);
+  line-height:1.32;letter-spacing:-.02em;max-width:28rem;margin:0 0 1.5rem;
+}
+.palabra{
+  display:inline-flex;align-items:center;gap:.7rem;
+  font-family:var(--f-titulo);font-weight:800;letter-spacing:.12em;
+  background:var(--vino);color:#fff;padding:1.05rem 1.6rem;
+  font-size:.92rem;text-transform:uppercase;text-decoration:none;
+  transition:background .18s ease,transform .18s ease;
+}
+.palabra:hover,.palabra:focus-visible{background:var(--rojo);transform:translateY(-1px)}
+.palabra span{font-size:1.05em;line-height:1}
+
+.fuentes{margin-top:3rem}
+.fuentes ol{margin:.9rem 0 0;padding-left:1.1rem;font-size:.8rem;line-height:1.65;color:var(--humo);max-width:36rem}
+.fuentes li{margin-bottom:.25rem}
+.legal{
+  margin-top:2.5rem;padding-top:1.35rem;border-top:1px solid var(--linea-2);
+  font-size:.76rem;line-height:1.55;color:var(--humo-2);max-width:34rem;
+}
+
+.hueco{margin-top:.9rem}
+
+/* ---------- ESCRITORIO: carril editorial ---------- */
+@media (min-width:900px){
+  .envoltura{max-width:62rem;padding:0 2.5rem}
+  section{
+    display:grid;grid-template-columns:14rem 1fr;
+    gap:0 3.25rem;padding:4.25rem 0;
+  }
+  .carril{position:sticky;top:2.75rem;align-self:start}
+  .carril h2{margin-top:.75rem}
+  .portada{min-height:88vh}
+}
+
+/* ---------- ESCRITORIO ANCHO: dos columnas dentro de la ficha ---------- */
+@media (min-width:1180px){
+  .envoltura{max-width:71rem}
+  section{grid-template-columns:15rem 1fr;gap:0 4rem}
+  .ficha{padding:2rem 1.9rem}
+  .ficha__cuerpo{display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem;align-items:start}
+  .ficha__texto{grid-column:1;grid-row:1}
+  .datos{grid-column:2;grid-row:1;margin:0}
+  .mio{grid-column:1 / -1;grid-row:2}
+  .extras{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}
+  .extras .extra:nth-child(-n+2){margin-top:0}
+}
+
+@media (max-width:560px){
+  .ficha{padding:1.4rem 1.1rem}
+  .datos__fila,.leyenda__fila{grid-template-columns:1fr;gap:.15rem}
+  .datos__fila dt{line-height:1.5}
+  .palabra{width:100%;justify-content:center;text-align:center}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  .balanza__tramo{animation:crecer .9s cubic-bezier(.2,.7,.3,1) both}
+  @keyframes crecer{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+</style>
+</head>
+<body>
+<div class="envoltura">
+
+  <!-- ═══════════ PORTADA ═══════════ -->
+  <header class="portada">
+    <div class="sello marca__logo" role="img" aria-label="JE Coaching"></div>
+    <div>
+      <p class="rotulo rotulo--vino" style="margin-bottom:1rem">Guía de suplementación</p>
+      <h1 class="titular">Un suplemento<br>es el <em>5&nbsp;%</em>.</h1>
+    </div>
+    <p class="entradilla">
+      Y ese 5&nbsp;% solo funciona cuando el otro 95&nbsp;% ya está. Aquí tienes
+      cuáles valen, cuánto y cuándo — y cuáles todavía no te tocan.
+    </p>
+    <div class="balanza">
+      <div class="balanza__barra">
+        <div class="balanza__tramo balanza__tramo--base">95&nbsp;% · TU BASE</div>
+        <div class="balanza__tramo balanza__tramo--extra">5&nbsp;%</div>
+      </div>
+      <div class="balanza__pie">
+        <span>Comida · sueño · entreno · estrés · adherencia</span>
+        <span>Suplementos</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════ CÓMO LEER ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">Cómo leer esto</p>
+      <h2>Nada aquí<br>va sin nota.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          No todo lo que se vende tiene el mismo respaldo, y no te voy a hacer creer que sí.
+          Al lado de cada suplemento hay tres puntos: eso es lo sólida que es la evidencia
+          <strong>para lo que yo digo que sirve</strong>, no para lo que te lo venden.
+        </p>
+      </div>
+
+      <div class="leyenda">
+        <div class="leyenda__fila">
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto punto--on"></i></span>Sólida</span>
+          <p>Meta-análisis y posicionamientos oficiales. Cuenta con ello.</p>
+        </div>
+        <div class="leyenda__fila">
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+          <p>Estudios a favor y en contra. Puede servirte; no te lo prometo.</p>
+        </div>
+        <div class="leyenda__fila">
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto"></i><i class="punto"></i></span>Débil</span>
+          <p>Poco respaldo en gente sana y entrenada. Yo no gastaría aquí primero.</p>
+        </div>
+      </div>
+
+      <div class="aviso" style="margin-top:1.75rem">
+        <span class="rotulo rotulo--vino">Y hay una tercera cosa</span>
+        Vas a leer <strong>lo mío</strong>: lo que tomo yo y por qué lo hago así. Eso no es
+        evidencia, es mi experiencia — y va siempre marcado aparte. Las fuentes, todas de
+        2023 en adelante, están al final.
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 00 ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">00 &nbsp;·&nbsp; La base</p>
+      <h2>Primero,<br>el 95&nbsp;%.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          Si duermes cinco horas y comes a ojo, no hay creatina que te salve. Un suplemento
+          no construye nada: <strong>tapa un agujero</strong>. Si tu base está llena de
+          agujeros, estás pagando por tapar los que hiciste tú.
+        </p>
+        <p>Antes de mirar un bote, responde estas cinco con números.</p>
+      </div>
+
+      <ul class="pilares">
+        <li><b>1</b><span>¿Cuántas calorías y cuánta proteína comes al día?
+          <i>¿Lo registras, o lo calculas de memoria?</i></span></li>
+        <li><b>2</b><span>¿Cuántas horas duermes de verdad?
+          <i>No a qué hora te acuestas. Cuántas duermes.</i></span></li>
+        <li><b>3</b><span>¿Qué peso y qué repeticiones hiciste hace tres semanas?
+          <i>Si no está anotado, no entrenas: adivinas.</i></span></li>
+        <li><b>4</b><span>¿Cuántos de los últimos treinta días cumpliste el plan entero?</span></li>
+        <li><b>5</b><span>¿Cómo está tu estrés fuera del gimnasio?</span></li>
+      </ul>
+
+      <div class="aviso">
+        <span class="rotulo rotulo--vino">Si has fallado una</span>
+        Ahí está tu mejora más barata del año, y no cuesta dinero.
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ LOS CUATRO ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">Los cuatro esenciales</p>
+      <h2>Solo uno<br>te hace crecer.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          De estos cuatro, <strong>tres solo te devuelven lo que tu día a día no te da</strong>.
+          Uno solo suma por encima de una base ya buena — y por eso va primero.
+        </p>
+      </div>
+
+      <!-- 01 CREATINA -->
+      <article class="ficha">
+        <div class="ficha__cabecera">
+          <span class="ficha__num">01</span>
+          <h3 class="ficha__nombre">Creatina monohidrato</h3>
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto punto--on"></i></span>Sólida</span>
+        </div>
+        <div class="ficha__cuerpo">
+          <div class="ficha__texto">
+            <p>
+              Te deja hacer <strong>más trabajo por sesión</strong>, y ese trabajo repetido
+              durante meses es lo que se convierte en músculo.
+            </p>
+            <p>
+              <strong>Y no deja de funcionar porque lleves años.</strong> En un meta-análisis de
+              61 ensayos, los que ya entrenaban ganaron <strong>1,82&nbsp;kg</strong> de masa
+              libre de grasa frente a placebo; los que empezaban de cero, 1,23. Con un matiz:
+              en el principiante buena parte de eso es agua. En el entrenado es tejido.
+            </p>
+            <div class="aviso">
+              <span class="rotulo rotulo--vino">No hace falta fase de carga</span>
+              Solo adelanta la saturación unas semanas. Con tu dosis de siempre llegas al mismo
+              sitio, sin molestias y sin gastar de más.
+            </div>
+          </div>
+
+          <dl class="datos">
+            <div class="datos__fila"><dt>Dosis</dt>
+              <dd><b>3–5 g al día</b><span>O 0,1 g por kilo.</span></dd></div>
+            <div class="datos__fila"><dt>Cuándo</dt>
+              <dd><b>La hora da igual</b><span>Todos los días, entrenes o no. Funciona por acumulación.</span></dd></div>
+            <div class="datos__fila"><dt>Qué comprar</dt>
+              <dd><b>Monohidrato, y punto</b><span>Las formas caras no hacen nada que él no haga.</span></dd></div>
+            <div class="datos__fila"><dt>Ojo con</dt>
+              <dd><b>La báscula al principio</b><span>Subes peso por agua dentro del músculo. No es grasa.</span></dd></div>
+          </dl>
+
+          <div class="mio">
+            <div class="sello mio__sello" aria-hidden="true"></div>
+            <div>
+              <b>Lo que tomo yo</b>
+              <strong>10&nbsp;g al día:</strong> 5 en ayunas y 5 en el entreno; los días que no
+              entreno, los 10 en ayunas. Voy holgado porque también alimenta al cerebro cuando
+              duermes mal — evidencia joven, pero a mí me compensa. Para músculo, con 3–5 te sobra.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 VITAMINA D3 -->
+      <article class="ficha">
+        <div class="ficha__cabecera">
+          <span class="ficha__num">02</span>
+          <h3 class="ficha__nombre">Vitamina D3</h3>
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto punto--on"></i></span>Sólida</span>
+        </div>
+        <div class="ficha__cuerpo">
+          <div class="ficha__texto">
+            <p>
+              Esta no te potencia: <strong>te corrige</strong>. Por debajo de rango hay menos fuerza
+              y más lesiones, y andar corto es lo normal: en invierno afecta al
+              <strong>40&nbsp;-&nbsp;70&nbsp;% de los deportistas</strong>, sobre todo entrenando
+              en interior. Si ya estás en rango, más no te hace más fuerte.
+            </p>
+            <div class="aviso">
+              <span class="rotulo rotulo--vino">Aquí no se adivina, se mide</span>
+              El valor que se pide en la analítica se llama <strong>25-OH-D</strong>. Es la
+              diferencia entre saberlo y suponerlo.
+            </div>
+          </div>
+
+          <dl class="datos">
+            <div class="datos__fila"><dt>Dosis</dt>
+              <dd><b>≈ 2.000 UI al día</b><span>La pauta conservadora para no caer en déficit.</span></dd></div>
+            <div class="datos__fila"><dt>Cuándo</dt>
+              <dd><b>Con comida con grasa</b><span>Se absorbe bastante mejor que en ayunas.</span></dd></div>
+            <div class="datos__fila"><dt>Qué comprar</dt>
+              <dd><b>D3, colecalciferol</b><span>Suele venir con K2; esa mezcla está menos estudiada que la D sola.</span></dd></div>
+            <div class="datos__fila"><dt>Ojo con</dt>
+              <dd><b>El techo de 4.000 UI</b><span>Por encima, solo con analítica y con alguien que la lea.</span></dd></div>
+          </dl>
+
+          <div class="mio">
+            <div class="sello mio__sello" aria-hidden="true"></div>
+            <div>
+              <b>Lo que tomo yo</b>
+              <strong>8.000&nbsp;UI al día</strong>, en dos tomas. <strong>Eso no es la
+              recomendación general</strong>: es mi dosis, con mis analíticas y con seguimiento.
+              Tú empieza por tus 2.000 y por saber en qué número estás.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 MAGNESIO -->
+      <article class="ficha">
+        <div class="ficha__cabecera">
+          <span class="ficha__num">03</span>
+          <h3 class="ficha__nombre">Magnesio bisglicinato</h3>
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+        </div>
+        <div class="ficha__cuerpo">
+          <div class="ficha__texto">
+            <p>
+              <strong>El magnesio no es un somnífero.</strong> Si lo compras esperando dormirte
+              de golpe, te vas a decepcionar. El argumento real es otro y ese sí aguanta:
+              <strong>entrenando se pierde</strong>. Los deportistas tienen menos magnesio en
+              sangre y lo excretan más por orina <em>aunque coman más que el resto</em>.
+            </p>
+          </div>
+
+          <dl class="datos">
+            <div class="datos__fila"><dt>Dosis</dt>
+              <dd><b>200–400 mg al día</b><span>De magnesio elemental. Lee la última fila.</span></dd></div>
+            <div class="datos__fila"><dt>Cuándo</dt>
+              <dd><b>Con una comida</b><span>De noche si te sienta bien: por hábito, no por efecto horario.</span></dd></div>
+            <div class="datos__fila"><dt>Qué comprar</dt>
+              <dd><b>Bisglicinato</b><span>Se tolera mejor. El óxido y el citrato tiran a laxante.</span></dd></div>
+            <div class="datos__fila"><dt>Ojo con</dt>
+              <dd><b>El truco de la etiqueta</b><span>«1.000 mg de bisglicinato» pueden ser 100 de magnesio real. Busca los mg de magnesio <b style="display:inline">elemental</b>.</span></dd></div>
+          </dl>
+
+          <div class="mio">
+            <div class="sello mio__sello" aria-hidden="true"></div>
+            <div>
+              <b>Lo que tomo yo</b>
+              <strong>400&nbsp;mg al día</strong>, en dos tomas de 200. Repartido me sienta
+              mejor que todo junto.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 OMEGA 3 -->
+      <article class="ficha">
+        <div class="ficha__cabecera">
+          <span class="ficha__num">04</span>
+          <h3 class="ficha__nombre">Omega 3 · EPA + DHA</h3>
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto punto--on"></i></span>Sólida</span>
+        </div>
+        <div class="ficha__cuerpo">
+          <div class="ficha__texto">
+            <p>
+              Empiezo por lo que no hace, porque es lo que te vendieron:
+              <strong>el omega 3 no construye músculo.</strong> Ni un gramo. Se ha mirado en
+              gente sana, con dosis altas y meses de por medio, y la síntesis proteica no se mueve.
+            </p>
+            <p>
+              ¿Y por qué está entre los cuatro? Porque <strong>tapa un agujero real de tu
+              dieta</strong>: si no comes pescado azul dos o tres veces por semana —y casi nadie
+              lo hace— vas corto.
+            </p>
+          </div>
+
+          <dl class="datos">
+            <div class="datos__fila"><dt>Dosis</dt>
+              <dd><b>2–5 g al día</b><span>De EPA + DHA sumados, que no es lo mismo que gramos de aceite.</span></dd></div>
+            <div class="datos__fila"><dt>Cuándo</dt>
+              <dd><b>Con comida con grasa</b><span>Igual que la D3. En dos tomas sienta mejor.</span></dd></div>
+            <div class="datos__fila"><dt>Qué comprar</dt>
+              <dd><b>El que declare EPA y DHA</b><span>Ignora el número de la portada. Suma el EPA y el DHA de atrás: a veces son cuatro cápsulas, no una.</span></dd></div>
+            <div class="datos__fila"><dt>Ojo con</dt>
+              <dd><b>La rancidez</b><span>Si al abrirlo huele fuerte a pescado, está oxidado.</span></dd></div>
+          </dl>
+
+          <div class="mio">
+            <div class="sello mio__sello" aria-hidden="true"></div>
+            <div>
+              <b>Lo que tomo yo</b>
+              <strong>4&nbsp;g al día</strong>, en dos tomas con comida. No lo tomo para crecer:
+              lo tomo porque no como pescado suficiente y porque quiero seguir entrenando dentro
+              de veinte años.
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ 05 CAFEÍNA ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">05 &nbsp;·&nbsp; Bonus</p>
+      <h2>O la respetas,<br>o te resta.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          No la meto entre los cuatro porque no es una base: es una
+          <strong>herramienta</strong>. Después de la creatina es lo mejor documentado que hay.
+          Pero tiene dos trampas, y las dos van de cómo la usas.
+        </p>
+      </div>
+
+      <article class="ficha">
+        <div class="ficha__cabecera">
+          <span class="ficha__num">05</span>
+          <h3 class="ficha__nombre">Cafeína</h3>
+          <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto punto--on"></i></span>Sólida</span>
+        </div>
+        <div class="ficha__cuerpo">
+          <div class="ficha__texto">
+            <div class="aviso" style="margin-top:0">
+              <span class="rotulo rotulo--vino">Trampa 1 · a diario deja de servirte</span>
+              El que consume menos de 3&nbsp;mg/kg al día saca <strong>cuatro veces más
+              rendimiento</strong> de ella que el habituado. Si la tomas todos los días ya no es
+              una herramienta: es un mantenimiento para sentirte normal.
+            </div>
+            <div class="aviso">
+              <span class="rotulo rotulo--vino">Trampa 2 · el pre-entreno de la noche</span>
+              La cafeína tarda muchísimo en irse. Para no perder sueño, un <strong>café</strong>
+              hay que tomarlo <strong>9 horas antes</strong> de dormir; un
+              <strong>pre-entreno</strong>, <strong>13</strong>. Sí, trece.
+              <br><br>
+              Si entrenas a las 20:00 y te acuestas a las 23:00, duermes con el bote dentro.
+              <strong>Ese pre-entreno no te suma un 5&nbsp;%, te rompe el 95&nbsp;%.</strong>
+            </div>
+          </div>
+
+          <dl class="datos">
+            <div class="datos__fila"><dt>Dosis</dt>
+              <dd><b>3–6 mg por kilo</b><span>Para 70 kg: entre 210 y 420 mg. Por debajo de 3 mg/kg se diluye.</span></dd></div>
+            <div class="datos__fila"><dt>Cuándo</dt>
+              <dd><b>30–60 min antes</b><span>Mirando la hora a la que te acuestas, no solo la del entreno.</span></dd></div>
+            <div class="datos__fila"><dt>Qué comprar</dt>
+              <dd><b>Café o cafeína anhidra</b><span>Lo que importa es saber cuántos miligramos tomas. En el café no lo sabes.</span></dd></div>
+            <div class="datos__fila"><dt>Ojo con</dt>
+              <dd><b>Tu propia vida media</b><span>Va de 2 a 10 horas según la persona.</span></dd></div>
+          </dl>
+
+          <div class="mio">
+            <div class="sello mio__sello" aria-hidden="true"></div>
+            <div>
+              <b>Lo que tomo yo</b>
+              <strong>Sí uso pre-entreno</strong>: el Elektro Ki de Life Pro,
+              <strong>200&nbsp;mg de cafeína</strong> por dosis. Y lo uso como lo que es, una
+              herramienta puntual, con la cuenta del sueño hecha antes. Ese es todo el secreto:
+              no es el bote, es dónde lo pones en el día.
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ 06 LOS DEMÁS ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">06 &nbsp;·&nbsp; Los que no son esenciales</p>
+      <h2>La capa<br>de después.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          Aquí no hay lista negra: el problema no es si sirven, es <strong>cuándo
+          entran</strong>. Uno que tomas tres semanas y dejas no es inversión, es gasto.
+        </p>
+      </div>
+
+      <div class="extras">
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Pre-entreno</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            Dale la vuelta al bote y compara con esos números. Si entrenas de noche, relee el 05.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            No es humo: el problema casi nunca es el ingrediente, es <strong>la dosis</strong>.
+            La citrulina rinde a 8&nbsp;g (12 de malato) y la mayoría de botes llevan 1 o 2. La
+            beta-alanina pide 4–6&nbsp;g diarios durante cuatro semanas, y sube el volumen, no
+            la fuerza.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">BCAA y aminoácidos esenciales</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto"></i><i class="punto"></i></span>Débil</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            Cuando no puedes asegurar la proteína del día: viajes, turnos largos, poco apetito.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            Los BCAA son 3 de los 9 esenciales: con tres no se construye nada. Y aunque los EAA
+            completos suban la síntesis más rápido que la comida, <strong>si ya llegas a
+            1,6&nbsp;g de proteína por kilo no hay beneficio medible</strong>.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Quemadores</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto"></i><i class="punto"></i></span>Débil</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            Solo con actividad alta, déficit real y todo lo demás controlado. Fuera de ahí, es
+            cafeína cara.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            Lo mejor documentado es cafeína con té verde, y el número es
+            <strong>−0,64&nbsp;kg</strong>. No es una errata. No crean el déficit: aceleran un
+            poco el que ya existe. Y entre 2023 y 2024 la FDA recibió más de cien avisos de
+            eventos adversos por estos productos, treinta con <strong>enzimas hepáticas
+            elevadas</strong>.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Glutamina</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            En cargas muy altas y épocas de mucho estrés, como apoyo. Nunca de las primeras compras.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            En gente sana y entrenada la evidencia es inconsistente: lo bueno viene de estados
+            clínicos o muy catabólicos, no de alguien que entrena cinco días y come bien.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Berberina</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            En volumen, para manejar mejor una ingesta alta de carbohidratos. No es un quemador.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            Sí tiene efecto real sobre glucosa y lípidos: los ensayos usan
+            <strong>1.000–1.500&nbsp;mg al día con las comidas</strong>. Y es <strong>la única de
+            esta guía con interacciones de verdad</strong>: puede subir los niveles de otros
+            fármacos. <strong>Si tomas medicación, consúltalo antes con tu médico.</strong>
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Greens y multivitamínico</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto"></i><i class="punto"></i></span>Débil</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            Como red barata cuando la dieta está restringida o monótona: definición y prep,
+            no volumen.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            <strong>Los greens no sustituyen a la verdura</strong>, y lo de «alcalinizar» no se
+            traduce en nada demostrado. El multivitamínico, igual: en gente bien alimentada no
+            mueve la aguja.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Vinagre de manzana</span>
+            <span class="evidencia"><span class="puntos"><i class="punto punto--on"></i><i class="punto punto--on"></i><i class="punto"></i></span>Mixta</span>
+          </span>
+            <span class="veredicto">
+            <b>Cuándo sí vale</b>
+            Como hábito barato antes de una comida alta en carbohidratos. No esperes más que eso.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            Hay meta-análisis con bajadas de glucosa en ayunas, pero <strong>sobre todo en
+            diabetes tipo 2</strong>. En gente sana y entrenada el efecto es mucho menor.
+          </p>
+        </details>
+
+        <details class="extra">
+          <summary>
+            <span class="extra__cabecera">
+            <span class="extra__nombre">Proteína en polvo y ciclodextrina</span>
+            <span class="evidencia">Esto es comida</span>
+          </span>
+            <span class="veredicto">
+            <b>Cómo pensarlos</b>
+            Súmalos a tus macros, no a tu lista de suplementos. Ahí se ve solo si te hacen falta.
+          </span>
+            <span class="extra__pista">El porqué</span>
+          </summary>
+          <p>
+            No son suplementos, aunque se vendan en el mismo pasillo. El <strong>iso whey</strong>
+            entra en tu proteína del día; la <strong>ciclodextrina</strong> es azúcar bien
+            diseñada, no magia.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 07 MI STACK ═══════════ -->
+  <section>
+    <div class="carril">
+      <p class="rotulo">07 &nbsp;·&nbsp; Mi stack</p>
+      <h2>Todo lo<br>que tomo yo.</h2>
+    </div>
+    <div>
+      <div class="prosa">
+        <p>
+          Te lo enseño entero porque quiero que veas <strong>el orden, no la lista</strong>. Yo
+          tomo bastantes más de cuatro cosas — pero mi 95&nbsp;% ya está cuadrado:
+          <strong>3.234,20&nbsp;kcal</strong> pesadas y registradas, cinco litros de agua y un
+          entrenamiento anotado sesión a sesión. <strong>Los suplementos vienen después. Nunca
+          antes.</strong>
+        </p>
+      </div>
+
+      <div class="tabla-envoltura">
+        <table>
+          <caption>Día de entrenamiento. En día de descanso desaparece el intra.</caption>
+          <thead>
+            <tr><th scope="col">Momento</th><th scope="col">Qué tomo</th><th scope="col">Por qué ahí</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Antes de<br>desayunar</th>
+              <td>15 ml de vinagre de manzana · 10 g de greens · 5 g de glutamina · 5 g de
+                creatina · 500 mg de berberina</td>
+              <td>Dejo la creatina asegurada al levantarme.<span>Si la dejo para después, algún día se me olvida.</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Comida 1</th>
+              <td>Multivitamínico · 4.000 UI de vitamina D3 + K2 · 2 g de omega 3 · 200 mg de
+                magnesio bisglicinato</td>
+              <td>Con comida y con grasa.<span>Es cuando la D3 y el omega 3 se absorben de verdad.</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Intra<br>entreno</th>
+              <td>5 g de creatina · 5 g de glutamina · 1 g de sal · 20 g de ciclodextrina</td>
+              <td>Energía y sales durante la sesión.</td>
+            </tr>
+            <tr>
+              <th scope="row">Post<br>entreno</th>
+              <td>30 g de iso whey sobre crema de arroz</td>
+              <td>Esto es una comida, no un suplemento.</td>
+            </tr>
+            <tr>
+              <th scope="row">Comida 4</th>
+              <td>Lo mismo de la comida 1 <strong>+ 500 mg de berberina</strong></td>
+              <td>Repartir gana a meterlo todo junto.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="rotulo" style="margin-top:2rem">Mis totales del día</p>
+      <ul class="totales">
+        <li>Creatina <b>10 g</b></li>
+        <li>Vitamina D3 <b>8.000 UI</b></li>
+        <li>Omega 3 <b>4 g</b></li>
+        <li>Magnesio <b>400 mg</b></li>
+        <li>Berberina <b>1.000 mg</b></li>
+        <li>Glutamina <b>10 g</b></li>
+        <li>Greens <b>10 g</b></li>
+      </ul>
+
+      <div class="aviso" style="margin-top:1.75rem">
+        <span class="rotulo rotulo--vino">Antes de que copies la lista</span>
+        Mis 8.000&nbsp;UI de D3 no son la recomendación general: el techo son 4.000 y yo voy al
+        doble porque me hago analíticas. Este es un stack de <strong>volumen</strong>, con años de
+        base debajo. <strong>No copies la lista: copia el orden.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CIERRE ═══════════ -->
+  <section class="cierre">
+    <div class="carril">
+      <p class="rotulo">Y ahora</p>
+    </div>
+    <div>
+      <p class="firma">
+        No hay suplementos milagrosos.<br>
+        Hay precisión, repetida en el tiempo.
+      </p>
+
+      <div class="prosa" style="margin-bottom:1.75rem">
+        <p>
+          Si has llegado hasta aquí y te has dado cuenta de que tu problema no está en la
+          estantería, escríbeme y lo miramos con tus números. No hace falta que compres nada.
+        </p>
+      </div>
+
+      <a class="palabra" href="https://ig.me/m/_joacoespinoza" target="_blank" rel="noopener">
+        Escríbeme SUPLEMENTOS <span>&#8594;</span>
+      </a>
+
+      <div class="fuentes">
+        <p class="rotulo">De dónde sale todo esto</p>
+        <ol>
+          <li>Creatina en entrenados y principiantes: meta-análisis dosis-respuesta, 61 ensayos, 2025.</li>
+          <li>Creatina, dosis y GRADE — <em>JISSN</em>, 2024. Fuerza y potencia — <em>Nutrients</em>, 2025.</li>
+          <li>Creatina y cognición con falta de sueño — <em>Nutrients</em>, 2026; <em>Scientific Reports</em>, 2024.</li>
+          <li>Vitamina D en el deportista: revisión, 2025. Endocrine Society, 2024, y NIH.</li>
+          <li>Magnesio en deportistas: revisión sistemática y meta-análisis, 2023.</li>
+          <li>Omega 3 — <em>Nutrition Reviews</em>, 2025, y <em>Clinical Nutrition ESPEN</em>, 2025.</li>
+          <li>Cafeína, potencia y habituación: meta-análisis, 2025.</li>
+          <li>Cafeína y sueño — <em>Sleep Medicine Reviews</em>, 2023.</li>
+          <li>Posicionamientos de la ISSN: aminoácidos esenciales (2023) y beta-alanina.</li>
+          <li>Citrulina: meta-análisis dosis-respuesta, 21 ensayos, 2025.</li>
+          <li>Té verde: meta-análisis con GRADE. Eventos adversos notificados a la FDA, 2023–2024.</li>
+          <li>Berberina: farmacocinética, seguridad e interacciones, 2023–2025.</li>
+        </ol>
+      </div>
+
+      <p class="legal">
+        Esta guía es material educativo basado en la evidencia disponible y en mi experiencia como
+        coach. No sustituye el consejo de un médico o un dietista-nutricionista. Si tomas
+        medicación, tienes alguna condición de salud o estás embarazada, consúltalo antes de
+        empezar cualquier suplemento.
+        <br><br>
+        JE Coaching · Joaquín Espinoza · Agosto 2026
+      </p>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
